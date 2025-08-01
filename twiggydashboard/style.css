@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inder&display=swap');
+
+body {
+  font-family: 'Inder', sans-serif;
+}
+
+.nav-link {
+  @apply block px-3 py-2 rounded hover:bg-gray-700 text-white;
+}
+
+.icon-link::before {
+  content: '';
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+.stat-card {
+  @apply bg-[#051923] border border-gray-600 p-4 rounded text-center;
+}
+
+.stat-number {
+  @apply text-2xl mt-2 font-bold;
+}
+
+.section-title {
+  @apply text-xl text-yellow-300 mb-4;
+}
+
+.sapling-card {
+  @apply bg-[#101112] p-3 rounded border border-gray-600 text-center;
+}
+
+.sapling-img {
+  @apply mx-auto mb-2 rounded;
+}
+
+.update-card {
+  @apply bg-[#101112] p-3 rounded border border-gray-600;
+}
+body {
+  font-family: 'Inder', sans-serif;
+}

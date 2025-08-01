@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Twiggy Dashboard</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a2f2d2b6b1.js" crossorigin="anonymous"></script>
+
+  <!-- Google Font: Inder -->
+  <link href="https://fonts.googleapis.com/css2?family=Inder&display=swap" rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Inder', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-[#0f0f0f] text-white font-inder overflow-x-hidden">
+
+  <div class="flex flex-col lg:flex-row max-w-screen overflow-hidden">
+
+    <!-- Sidebar -->
+    <aside class="w-full lg:w-64 h-auto lg:h-screen bg-[#051923] p-10 border-r border-white/10">
+      <h1 class="text-4xl font-bold mb-10">Twiggy</h1>
+<nav class="space-y-4 text-sm">
+  <a href="#" class="block px-3 py-2 rounded hover:bg-[#0a1f2e] hover:text-green-500 transition duration-200">
+    <i class="fas fa-chart-pie mr-2"></i> Dashboard
+  </a>
+  <a href="#" class="block px-3 py-2 rounded hover:bg-[#0a1f2e] hover:text-green-500 transition duration-200">
+    <i class="fas fa-boxes mr-2"></i> Inventory
+  </a>
+  <a href="#" class="block px-3 py-2 rounded hover:bg-[#0a1f2e] hover:text-green-500 transition duration-200">
+    <i class="fas fa-seedling mr-2"></i> Garden
+  </a>
+  <a href="#" class="block px-3 py-2 rounded hover:bg-[#0a1f2e] hover:text-green-500 transition duration-200">
+    <i class="fas fa-shopping-cart mr-2"></i> Shop
+  </a>
+  <a href="#" class="block px-3 py-2 rounded hover:bg-[#0a1f2e] hover:text-green-500 transition duration-200">
+    <i class="fas fa-stairs mr-2"></i> Leaderboard
+  </a>
+</nav>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-4 md:p-6 space-y-8 overflow-hidden">
+
+      <!-- Dashboard Header -->
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xl font-semibold">Dashboard Overview</h2>
+        <div class="flex justify-end items-center p-4">
+          <button class="bg-[#0a1f2e] border border-white/10 px-4 py-2 rounded text-sm">
+          <i class="fas fa-sign-in-alt mr-1"></i> Login
+          </button>
+        </div>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-[#06464f] border border-white/10 p-4 rounded-lg text-center">
+          <i class="fas fa-tree text-xl mb-1"></i>
+          <p class="text-sm">Tree Count</p>
+          <p class="text-lg mt-1 font-bold">128</p>
+        </div>
+        <div class="bg-[#06464f] border border-white/10 p-4 rounded-lg text-center">
+          <i class="fas fa-wind text-xl mb-1"></i>
+          <p class="text-sm">O₂</p>
+          <p class="text-lg mt-1 font-bold">234</p>
+        </div>
+        <div class="bg-[#06464f] border border-white/10 p-4 rounded-lg text-center">
+          <i class="fas fa-apple-alt text-xl mb-1"></i>
+          <p class="text-sm">Forage</p>
+          <p class="text-lg mt-1 font-bold">Level 6</p>
+        </div>
+        <div class="bg-[#06464f] border border-white/10 p-4 rounded-lg text-center">
+          <i class="fas fa-hashtag text-xl mb-1"></i>
+          <p class="text-sm">Rank</p>
+          <p class="text-lg mt-1 font-bold">#42</p>
+        </div>
+      </div>
+
+      <!-- Recent Saplings -->
+      <section>
+        <h3 class="text-xl font-semibold mb-4 flex items-center">
+          <i class="fas fa-seedling mr-2"></i> Recent Saplings
+        </h3>
+        <div class="bg-[#02151f] border border-white/10 rounded-lg p-4">
+          <div class="grid grid-cols-2 sm:grid-cols-8 gap-4">
+            <!-- Sapling Cards -->
+            <div class="bg-[#0a1f2e] border border-white/10 rounded-lg p-4 m-2 overflow-hidden">
+              <div class="aspect-square bg-transparent rounded">
+                <img src="Trees/Alder.png" alt="Sapling"  class="w-full h-full object-cover rounded">
+              </div>
+              <div class="text-center mt-2">
+                <p class="text-sm font-medium">Oakling</p>
+              </div>
+            </div>
+            <div class="bg-[#0a1f2e] border border-white/10 rounded-lg p-4 m-2 overflow-hidden">
+              <div class="aspect-square bg-transparent rounded">
+                <img src="Trees/Baobab.png" alt="Sapling" class="w-full h-full object-cover rounded">
+              </div>
+              <div class="text-center mt-2">
+                <p class="text-sm font-medium">Sproutsy</p>
+              </div>
+            </div>
+            <div class="bg-[#0a1f2e] border border-white/10 rounded-lg p-4 m-2 overflow-hidden">
+              <div class="aspect-square bg-transparent rounded">
+                <img src="Trees/Birch.png" alt="Sapling" class="w-full h-full object-cover rounded">
+              </div>
+              <div class="text-center mt-2">
+                <p class="text-sm font-medium">Leaflet</p>
+              </div>
+            </div>
+            <div class="bg-[#0a1f2e] border border-white/10 rounded-lg p-4 m-2 overflow-hidden">
+              <div class="aspect-square bg-transparent rounded">
+                <img src="Trees/Cypress.png" alt="Sapling" class="w-full h-full object-cover rounded">
+              </div>
+              <div class="text-center mt-2">
+                <p class="text-sm font-medium">Twiggo</p>
+              </div>
+            </div>
+            <!-- Add more cards if needed -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent Updates -->
+      <section>
+  <h3 class="text-xl font-semibold mb-4 flex items-center">
+    <i class="fas fa-history mr-2"></i> Recent Updates
+  </h3>
+  <div class="bg-[#051923] border border-white/10 p-4 rounded-lg space-y-3">
+    
+    <div class="bg-[#0a1f2e] border border-white/10 p-3 rounded flex items-center">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout-icon lucide-sprout"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3"/><path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4"/><path d="M5 21h14"/></svg>
+          <div class="ml-3">New sapling added: Willow</div>
+    </div>
+
+        <div class="bg-[#0a1f2e] border border-white/10 p-3 rounded flex items-center">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-apple-icon lucide-apple"><path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z"/><path d="M10 2c1 .5 2 2 2 5"/></svg>          <div class="ml-3">Forage level increased to 6</div>
+    </div>
+    <div class="bg-[#0a1f2e] border border-white/10 p-3 rounded flex items-center">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bubbles-icon lucide-bubbles"><path d="M7.2 14.8a2 2 0 0 1 2 2"/><circle cx="18.5" cy="8.5" r="3.5"/><circle cx="7.5" cy="16.5" r="5.5"/><circle cx="7.5" cy="4.5" r="2.5"/></svg>          <div class="ml-3"> O₂ sent to ally grove</div>
+    </div>
+    
+    <div class="bg-[#0a1f2e] border border-white/10 p-3 rounded flex items-center">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy-icon lucide-trophy"><path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"/><path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"/><path d="M18 9h1.5a1 1 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"/><path d="M6 9H4.5a1 1 0 0 1 0-5H6"/></svg>          <div class="ml-3"> Rank climbed to #42</div>
+    </div>
+  </div>
+</section>
+
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
